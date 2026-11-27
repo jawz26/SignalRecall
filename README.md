@@ -36,6 +36,13 @@ Download the APK from [SignalRecall 0.13.0](https://github.com/jawz26/SignalReca
 
 Install JDK 17 or newer, Android SDK Platform 35, and Android Build Tools 35.0.1. Configure the Android SDK in Android Studio or set `ANDROID_HOME`. Run `./gradlew :app:assembleDebug` on macOS or Linux, or `gradlew.bat :app:assembleDebug` on Windows. A locally signed APK requires a matching signer to update an existing installation.
 
+## Contributors
+
+- **jawz26** shaped the project and tested releases on an Android device.
+- **OpenAI Codex** implemented the reader features, ran the tests, and prepared the release.
+- **DeepSeek V4.1 Flash** proposed changes to archive browsing, archive management, and privacy controls.
+- **OpenAI Luna** independently reviewed the changes and test evidence.
+
 ## License
 
 SignalRecall application code is licensed under the GNU General Public License v3. The bundled [Signal archive protocol code](third_party/signal-archive/) retains its GNU Affero General Public License v3 terms and upstream notices.
