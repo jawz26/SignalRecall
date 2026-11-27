@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <permission android:name="${applicationId}.LOCK_INTERNAL" android:protectionLevel="signature"/>
+    <uses-permission android:name="${applicationId}.LOCK_INTERNAL"/>
+    <application
+        android:label="SignalRecall" android:icon="@drawable/signalrecall_launcher"
+        android:theme="@style/ArchiveTheme"
+        android:allowBackup="false"
+        android:enableOnBackInvokedCallback="false"
+        android:fullBackupContent="false"
+        android:usesCleartextTraffic="false">
+        <activity android:name="org.signalarchiver.viewer.MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
