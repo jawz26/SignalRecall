@@ -1,3 +1,5 @@
+<img src="app/src/main/res/drawable-nodpi/signalrecall_launcher.png" alt="SignalRecall app icon" width="112" height="112">
+
 # SignalRecall
 
 SignalRecall is an independent, offline Signal backup reader for Android. It imports a backup into a password-protected local archive so you can browse chats and media, search messages, and view call history.
