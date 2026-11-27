@@ -39,7 +39,7 @@ Install JDK 17 or newer, Android SDK Platform 35, and Android Build Tools 35.0.1
 ## Contributors
 
 - **jawz26** shaped the project and tested releases on an Android device.
-- **OpenAI Codex** implemented the reader features, ran the tests, and prepared the release.
+- **[OpenAI Codex](https://github.com/codex)** implemented the reader features, ran the tests, and prepared the release.
 - **DeepSeek V4.1 Flash** proposed changes to archive browsing, archive management, and privacy controls.
 - **OpenAI Luna** independently reviewed the changes and test evidence.
 
